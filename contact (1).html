@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Loving Homes | تواصل معنا</title>
+  <link rel="stylesheet" href="css/style.css" />
+<link rel="stylesheet" href="css/zoom.css">
+<script src="js/zoom.js"></script>
+</head>
+<body>
+  <header class="topbar">
+    <div class="container inner">
+      <a class="brand" href="index.html" aria-label="Loving Homes">
+        <div class="logo">LH</div>
+        <div>
+          <div style="font-size:14px;opacity:.95">Loving Homes</div>
+          <div style="font-size:12px;opacity:.85">فندق للكلاب • هونج كونج</div>
+        </div>
+      </a>
+      <nav class="nav" aria-label="القائمة">
+        <a href="index.html">الرئيسية</a>
+        <a href="services.html">الخدمات</a>
+        <a href="products.html">المنتجات</a>
+        <a href="gallery.html">المعرض</a>
+        <a href="contact.html">تواصل معنا</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <div class="card hero-left">
+        <p class="kicker">تواصل معنا</p>
+        <h1 class="h1">نموذج حجز/استفسار</h1>
+      </div>
+    </section>
+
+    <section class="section split">
+      <div class="card form">
+        <form id="contactForm" novalidate>
+          <label>الاسم</label>
+          <input type="text" name="name" placeholder="الاسم" required />
+
+          <label>البريد الإلكتروني</label>
+          <input type="email" name="email" placeholder="example@email.com" required />
+
+          <label>نوع الطلب</label>
+          <select name="type">
+            <option value="booking">حجز إقامة</option>
+            <option value="groom">استحمام/تجميل</option>
+            <option value="training">تدريب</option>
+            <option value="question">استفسار عام</option>
+          </select>
+
+          <label>الرسالة</label>
+          <textarea name="message" placeholder="اكتب تفاصيل (العمر، الوزن، المدة...)" required></textarea>
+
+          <button class="btn primary" type="submit">إرسال</button>
+          <div id="formAlert" class="alert"></div>
+          <div id="formSuccess" class="success"></div>
+        </form>
+      </div>
+
+      <div class="card list">
+        <h2>معلومات التواصل</h2>
+        <ul>
+          <li>الهاتف: +852 5555 1234</li>
+          <li>الإيميل: hello@lovinghomes.hk</li>
+          <li>العنوان: Kowloon, Hong Kong (Demo)</li>
+        </ul>
+
+        <h2 style="margin-top:14px">موقعنا على الخريطة</h2>
+        <!-- خريطة Google Maps -->
+        <iframe 
+          src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3681.234567891234!2d114.17473631543393!3d22.319303185518707!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3404000000000001%3A0xabcdef1234567890!2sKowloon%2C%20Hong%20Kong!5e0!3m2!1sar!2s!4v1700000000000!5m2!1sar!2s" 
+          width="100%" 
+          height="300" 
+          style="border:0;" 
+          allowfullscreen="" 
+          loading="lazy" 
+          referrerpolicy="no-referrer-when-downgrade">
+        </iframe>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container inner">
+      <div>Phone: +852 5555 1234 • Email: hello@lovinghomes.hk</div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+
+<div class="zoom-controls">
+<button onclick="zoomIn()">+</button>
+<button onclick="zoomOut()">-</button>
+<button onclick="zoomReset()">R</button>
+</div>
+
+</body>
+</html>
